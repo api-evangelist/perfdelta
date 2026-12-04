@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-PerfDelta provides a REST API for measuring website performance, focusing on PageSpeed and Core Web Vitals. Their service offers free speed tests for up to three pages, delivering real‑user metrics, lab measurements, competitor benchmarks, and AI‑generated recommendations to help improve load times and user experience.
+PerfDelta provides a free website speed testing service that measures page performance using Google PageSpeed Insights lab data and real‑user metrics from the Chrome UX Report. Users can run scans on multiple pages, compare Core Web Vitals against industry benchmarks and competitors, and view detailed audit results such as LCP, INP, CLS and resource optimization suggestions. The platform also offers historical tracking, performance budgets and project management features for ongoing site optimization.
 
-**Areas:** Performance · WebVitals · PageSpeed · API · Monitoring
+**Areas:** web performance · core web vitals · pagespeed · seo · website monitoring
 
 ## PerfDelta on APIs.io
 
@@ -133,14 +133,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://perfdelta.com/)
 - [Documentation](https://perfdelta.com/api-docs)
-- [API reference](https://perfdelta.com/api/v1/openapi.json)
 - [Pricing](https://perfdelta.com/pricing)
 - [Blog](https://perfdelta.com/blog)
 - [GitHub](https://github.com/PerfDelta)
 
 ## API Evangelist rating
 
-**Kin Score 47.2** — developing · rubric 0.30.0 · scored 2026-12-04
+**Kin Score 45.8** — developing · rubric 0.30.0 · scored 2026-12-04
 
 | Facet | Score |
 |---|---|
@@ -148,7 +147,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Contract quality | 67.8 |
 | Contract governance | 79.1 |
 | Operational transparency | 4.8 |
-| Developer ergonomics | 37.4 |
+| Developer ergonomics | 30.2 |
 | Access clarity | 31.5 |
 
 **Agent readiness 38.5** — agent-ready
