@@ -64,5 +64,136 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-PerfDelta is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://perfdelta.com/apis.json
+PerfDelta provides a REST API for measuring website performance, focusing on PageSpeed and Core Web Vitals. Their service offers free speed tests for up to three pages, delivering real‑user metrics, lab measurements, competitor benchmarks, and AI‑generated recommendations to help improve load times and user experience.
+
+**Areas:** Performance · WebVitals · PageSpeed · API · Monitoring
+
+## PerfDelta on APIs.io
+
+Everything profiled for PerfDelta is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/perfdelta/](https://apis.io/providers/perfdelta/)** — or go straight to one of the APIs or properties below.
+
+### APIs (6)
+
+- [PerfDelta Account API](https://apis.io/apis/perfdelta/perfdelta-account-api/) — Plan, budget and quota.
+- [PerfDelta Budgets API](https://apis.io/apis/perfdelta/perfdelta-budgets-api/) — Performance budgets and CI checks.
+- [PerfDelta Notes API](https://apis.io/apis/perfdelta/perfdelta-notes-api/) — Notes on scans, for example fix status reported by coding agents.
+- [PerfDelta Projects API](https://apis.io/apis/perfdelta/perfdelta-projects-api/) — Projects, URLs and competitors.
+- [PerfDelta Reports API](https://apis.io/apis/perfdelta/perfdelta-reports-api/) — Results, fixes, changes, full reports and history.
+- [PerfDelta Scans API](https://apis.io/apis/perfdelta/perfdelta-scans-api/) — Start scans and poll their status.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [PerfDelta Agentic Access](https://apis.io/agentic-access/perfdelta/perfdelta-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [Changes](https://apis.io/schemas/perfdelta/perfdelta-changes/)
+- [Fixes](https://apis.io/schemas/perfdelta/perfdelta-fixes/)
+- [Report](https://apis.io/schemas/perfdelta/perfdelta-report/)
+- [ReportDetails](https://apis.io/schemas/perfdelta/perfdelta-report-details/)
+- [ScanStarted](https://apis.io/schemas/perfdelta/perfdelta-scan-started/)
+- [Usage](https://apis.io/schemas/perfdelta/perfdelta-usage/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Perfdelta Context](https://apis.io/jsonld/perfdelta/perfdelta-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [PerfDelta API Rules](https://apis.io/rules/perfdelta/perfdelta-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [PerfDelta Authentication](https://apis.io/security/perfdelta/perfdelta-authentication/)
+- [PerfDelta Domain Security](https://apis.io/security/perfdelta/perfdelta-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [PerfDelta Plans Pricing](https://apis.io/plans/perfdelta/perfdelta-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://perfdelta.com/)
+- [Documentation](https://perfdelta.com/api-docs)
+- [API reference](https://perfdelta.com/api/v1/openapi.json)
+- [Pricing](https://perfdelta.com/pricing)
+- [Blog](https://perfdelta.com/blog)
+- [GitHub](https://github.com/PerfDelta)
+
+## API Evangelist rating
+
+**Kin Score 47.2** — developing · rubric 0.30.0 · scored 2026-12-04
+
+| Facet | Score |
+|---|---|
+| Discoverability | 70.0 |
+| Contract quality | 67.8 |
+| Contract governance | 79.1 |
+| Operational transparency | 4.8 |
+| Developer ergonomics | 37.4 |
+| Access clarity | 31.5 |
+
+**Agent readiness 38.5** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/perfdelta/](https://apis.io/providers/perfdelta/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for PerfDelta: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/perfdelta/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
